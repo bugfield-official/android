@@ -1,0 +1,11 @@
+# Build output
+/app/out/
+__pycache__/
+
+# The kit: your servers, pictures and fonts
+/kit/
+
+# Signing keys
+*.p12
+*.jks
+*.keystore
